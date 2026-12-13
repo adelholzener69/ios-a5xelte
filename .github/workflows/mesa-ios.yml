@@ -16,6 +16,11 @@ on:
       - "gpu/hakios-gl/**"
       - ".github/workflows/mesa-ios.yml"
 
+env:
+  HOMEBREW_NO_AUTO_UPDATE: "1"
+  HOMEBREW_NO_INSTALL_CLEANUP: "1"
+  HOMEBREW_NO_ANALYTICS: "1"
+
 jobs:
   build:
     # Intel runners: macos-14 (arm64) jobs went unacquired for hours (Oct 2026); any Xcode cross-builds this.
